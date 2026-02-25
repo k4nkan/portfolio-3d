@@ -1,0 +1,61 @@
+html {
+  height: 100%;
+  overflow-y: scroll;
+}
+
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  color: #fff;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+#first-view {
+  background-color: #000;
+  position: relative;
+  height: 200vh;
+
+  .kv-bg {
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+  }
+
+  .kv-no-bg {
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: block;
+  }
+
+  #webgl {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    display: block;
+    opacity: 0;
+  }
+}
+
+#about {
+  background-color: #0d1b2a;
+}
+
+#works {
+  background-color: #1a0d2a;
+  height: 100vh;
+}
+
+#contact {
+  background-color: #0d2a1b;
+  height: 100vh;
+}
